@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Databases and data directory
+*.db
+*.db-wal
+*.db-shm
+data/
+mlflow.db
+
+# Virtual environments
+venv/
+env/
+.venv/
+miniforge3/
+
+# Logs
+*.log
+logs/
+reports/synthetic_platform_validation/benchmark_state_trace.log
+
+# Live status dashboard files
+reports/synthetic_platform_validation/live_status.json
+reports/synthetic_platform_validation/live_status.json.tmp
+
+# IDEs and OS junk
+.DS_Store
+.idea/
+.vscode/
+.env
+
+# Project specific caches and output directories
+mlruns/
+mlruns.bak/
+checkpoints/
+spark-warehouse/
+/tmp/ares_fresh_chkpt_v3
